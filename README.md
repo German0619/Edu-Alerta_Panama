@@ -16,9 +16,9 @@ Equipo: Germán Carreño · Nathalia Rivera · Alison Vargas
   (seguimiento académico, intervenciones y recursos tecnológicos).
 - **Alcance de los datos:** **todos los datos que procesa el sistema son sintéticos** y cubren **premedia y media
   (7.º a 12.º)**: 16 centros de cada nivel, sin primaria. Las estadísticas públicas de MEDUCA (cuadros 2-12, 3-12 y
-  4-12, año lectivo 2024) son **solo referencia del documento** y **no se cargan al pipeline**. Ver
-  [DATA_SOURCES.md](DATA_SOURCES.md).
-- **Documento del proyecto:** `EDU_ALERTA_SIG_Final_con_niveles.docx` (entregado aparte, 30 de noviembre de 2026).
+  4-12, año lectivo 2024) son **solo referencia del documento** y **no se cargan al pipeline**. Los datos de prueba
+  los genera `src/edualerta/datagen.py` con una semilla fija, así que cada ejecución produce los mismos datos.
+- **Documento del proyecto:** se entrega aparte (2 de diciembre de 2026).
 
 ---
 
@@ -62,6 +62,22 @@ docker compose --profile tools up -d mongo-express                 # visor de Mo
 docker compose logs -f scheduler
 docker compose down          # detener (conserva datos)  ·  down -v  borra los volúmenes
 ```
+
+### Tablero en Power BI
+
+Cada corrida del pipeline exporta, como último paso, 12 CSV en modelo estrella (señales por estudiante, apoyo por
+centro y calidad de datos) a `/app/data/db/powerbi`. Para llevarlos al equipo:
+
+```bash
+docker compose cp app:/app/data/db/powerbi powerbi/datos   # o: python -m edualerta.export_powerbi --out <carpeta>
+```
+
+Para ver el tablero, abra **`powerbi/EDU-ALERTA.pbix`** con Power BI Desktop: el archivo ya trae los datos.
+
+`powerbi/EDU-ALERTA.pbip` es la versión editable del mismo tablero, en texto, y no guarda datos. Para actualizar los
+datos en otra computadora, cambie la ruta del parámetro `CarpetaDatos` en *Inicio › Transformar datos › Editar
+parámetros* (la carpeta `powerbi\datos\` del repositorio, con `\` al final) y pulse **Actualizar**. El proyecto se
+regenera con `python powerbi/generar_pbip.py powerbi`.
 
 ### MongoDB Atlas (opcional)
 

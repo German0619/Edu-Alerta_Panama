@@ -191,6 +191,14 @@ def run(trigger: str = "manual", usuario: str = "sistema", force: bool = False,
         (sql.now_iso(), estado, tot["leidos"], tot["aceptados"], tot["rechazados"], tot["omitidos"],
          json.dumps(pasos, ensure_ascii=False, default=str), json.dumps(errores, ensure_ascii=False), run_id))
     conn.commit()
+    # Último paso: dejar los CSV de Power BI al día. Va después de cerrar la bitácora para que
+    # la corrida actual aparezca terminada en calidad_ejecuciones.csv.
+    if estado != "fallida":
+        from edualerta import export_powerbi
+        step("Exportar CSV para Power BI", lambda: export_powerbi.export(export_powerbi.default_out()))
+        conn.execute("UPDATE ejecuciones_etl SET pasos=? WHERE id=?",
+                     (json.dumps(pasos, ensure_ascii=False, default=str), run_id))
+        conn.commit()
     summary = {"id": run_id, "estado": estado, **tot, "pasos": pasos, "errores": errores}
     audit.log(usuario, "ejecutar_pipeline", "ejecuciones_etl", str(run_id),
               {"disparador": trigger, "estado": estado, **tot}, perfil)

@@ -1,0 +1,97 @@
+﻿clave,centro_codigo,periodo_codigo,estudiantes,dias_asistidos,dias_programados,asistencia_pct,promedio,aprobados,evaluados,prioritarios,preventivos,pct_prioritarios,tiene_internet,velocidad_mbps,dispositivos,dispositivos_por_estudiante,necesidad_tecnologica,motivo_tecnologico,grupo_kmeans,silueta_kmeans,tipo_apoyo
+CE-001|2025-T1,CE-001,2025-T1,17,793,822,96.5,80.4,15,17,2,3,11.8,0,0.0,3,0.18,alta,Sin acceso a internet; 0.18 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-002|2025-T1,CE-002,2025-T1,16,719,781,92.1,80.2,16,16,2,6,12.5,1,36.0,2,0.12,media,0.12 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.41,Monitoreo regular
+CE-003|2025-T1,CE-003,2025-T1,13,625,638,98.0,86.6,13,13,0,0,0.0,1,118.3,5,0.38,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-004|2025-T1,CE-004,2025-T1,12,574,583,98.5,87.8,12,12,0,1,0.0,1,65.2,2,0.17,media,0.17 dispositivos/estudiante (< 0.25),Condiciones favorables,0.41,Monitoreo regular
+CE-005|2025-T1,CE-005,2025-T1,17,798,834,95.7,79.2,17,17,0,7,0.0,0,0.0,1,0.06,alta,Sin acceso a internet; 0.06 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-006|2025-T1,CE-006,2025-T1,14,652,684,95.3,78.6,13,14,1,5,7.1,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-007|2025-T1,CE-007,2025-T1,17,804,834,96.4,85.2,17,17,0,4,0.0,1,27.5,5,0.29,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-008|2025-T1,CE-008,2025-T1,18,846,879,96.2,82.3,18,18,1,4,5.6,0,0.0,2,0.11,alta,Sin acceso a internet; 0.11 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-009|2025-T1,CE-009,2025-T1,12,579,592,97.8,84.1,12,12,0,3,0.0,1,42.2,3,0.25,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-010|2025-T1,CE-010,2025-T1,17,814,833,97.7,86.9,17,17,0,1,0.0,1,81.7,5,0.29,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-011|2025-T1,CE-011,2025-T1,18,881,887,99.3,87.3,18,18,0,1,0.0,1,95.4,9,0.5,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-012|2025-T1,CE-012,2025-T1,17,807,836,96.5,82.0,17,17,0,6,0.0,1,58.7,7,0.41,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-013|2025-T1,CE-013,2025-T1,14,664,689,96.4,84.1,14,14,0,4,0.0,1,92.6,3,0.21,media,0.21 dispositivos/estudiante (< 0.25),Condiciones favorables,0.41,Monitoreo regular
+CE-014|2025-T1,CE-014,2025-T1,14,668,680,98.2,82.9,14,14,0,2,0.0,1,27.4,1,0.07,alta,0.07 dispositivos/estudiante (< 0.1),Condiciones favorables,0.41,Equipos y conectividad
+CE-015|2025-T1,CE-015,2025-T1,15,719,738,97.4,82.8,14,15,1,4,6.7,1,69.1,3,0.2,media,0.20 dispositivos/estudiante (< 0.25),Condiciones favorables,0.41,Monitoreo regular
+CE-016|2025-T1,CE-016,2025-T1,12,565,590,95.8,79.3,12,12,0,5,0.0,0,0.0,2,0.17,alta,Sin acceso a internet; 0.17 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-017|2025-T1,CE-017,2025-T1,17,799,827,96.6,87.0,17,17,0,3,0.0,1,45.1,5,0.29,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-018|2025-T1,CE-018,2025-T1,18,860,885,97.2,85.6,18,18,0,4,0.0,1,85.0,8,0.44,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-019|2025-T1,CE-019,2025-T1,14,665,686,96.9,77.8,13,14,1,6,7.1,1,55.4,3,0.21,media,0.21 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.41,Monitoreo regular
+CE-020|2025-T1,CE-020,2025-T1,13,624,634,98.4,83.0,13,13,0,1,0.0,1,85.2,5,0.38,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-021|2025-T1,CE-021,2025-T1,14,680,686,99.1,89.8,14,14,0,0,0.0,1,150.0,21,1.5,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-022|2025-T1,CE-022,2025-T1,15,726,740,98.1,88.5,15,15,0,1,0.0,1,95.2,8,0.53,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-023|2025-T1,CE-023,2025-T1,14,676,691,97.8,88.9,14,14,0,2,0.0,1,25.2,4,0.29,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-024|2025-T1,CE-024,2025-T1,15,684,731,93.6,87.7,15,15,0,7,0.0,1,22.1,4,0.27,baja,Sin carencias según criterios,Condiciones favorables,0.41,Monitoreo regular
+CE-025|2025-T1,CE-025,2025-T1,18,859,886,97.0,83.0,17,18,1,5,5.6,0,0.0,6,0.33,alta,Sin acceso a internet,Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-026|2025-T1,CE-026,2025-T1,13,611,635,96.2,85.7,13,13,0,2,0.0,0,0.0,2,0.15,alta,Sin acceso a internet; 0.15 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-027|2025-T1,CE-027,2025-T1,14,648,684,94.7,79.2,13,14,2,4,14.3,1,11.2,1,0.07,alta,0.07 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-028|2025-T1,CE-028,2025-T1,18,836,887,94.3,82.6,16,18,2,5,11.1,0,0.0,1,0.06,alta,Sin acceso a internet; 0.06 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-029|2025-T1,CE-029,2025-T1,15,700,730,95.9,80.9,13,15,2,4,13.3,1,25.5,0,0.0,alta,0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-030|2025-T1,CE-030,2025-T1,16,752,786,95.7,73.0,13,16,2,6,12.5,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-031|2025-T1,CE-031,2025-T1,14,608,677,89.8,79.6,14,14,0,10,0.0,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-032|2025-T1,CE-032,2025-T1,18,837,879,95.2,74.4,16,18,2,7,11.1,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.41,Equipos y conectividad
+CE-001|2025-T2,CE-001,2025-T2,17,811,838,96.8,81.3,15,17,2,3,11.8,0,0.0,3,0.18,alta,Sin acceso a internet; 0.18 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-002|2025-T2,CE-002,2025-T2,16,753,791,95.2,79.5,14,16,3,4,18.8,1,49.5,3,0.19,media,0.19 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.397,Tutoría académica
+CE-003|2025-T2,CE-003,2025-T2,13,615,639,96.2,84.8,13,13,0,1,0.0,1,71.1,4,0.31,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-004|2025-T2,CE-004,2025-T2,12,577,589,98.0,88.5,12,12,0,0,0.0,1,83.8,4,0.33,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-005|2025-T2,CE-005,2025-T2,17,796,836,95.2,77.2,17,17,0,4,0.0,0,0.0,1,0.06,alta,Sin acceso a internet; 0.06 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-006|2025-T2,CE-006,2025-T2,14,643,689,93.3,75.5,13,14,1,5,7.1,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-007|2025-T2,CE-007,2025-T2,17,801,832,96.3,83.6,17,17,0,4,0.0,0,0.0,5,0.29,alta,Sin acceso a internet,Condiciones favorables: menos estudiantes prioritarios,0.397,Equipos y conectividad
+CE-008|2025-T2,CE-008,2025-T2,18,837,881,95.0,81.4,17,18,2,3,11.1,1,47.7,1,0.06,alta,0.06 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-009|2025-T2,CE-009,2025-T2,12,573,588,97.4,83.4,12,12,0,0,0.0,1,18.9,5,0.42,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-010|2025-T2,CE-010,2025-T2,17,800,836,95.7,87.6,17,17,0,4,0.0,1,82.9,4,0.24,media,0.24 dispositivos/estudiante (< 0.25),Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-011|2025-T2,CE-011,2025-T2,18,864,878,98.4,85.7,18,18,0,1,0.0,1,56.9,8,0.44,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-012|2025-T2,CE-012,2025-T2,17,797,834,95.6,81.9,17,17,1,3,5.9,0,0.0,4,0.24,alta,Sin acceso a internet; 0.24 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-013|2025-T2,CE-013,2025-T2,14,670,686,97.7,84.1,13,14,1,2,7.1,1,76.9,4,0.29,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-014|2025-T2,CE-014,2025-T2,14,672,683,98.4,82.2,14,14,0,2,0.0,1,82.5,3,0.21,media,0.21 dispositivos/estudiante (< 0.25),Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-015|2025-T2,CE-015,2025-T2,15,711,736,96.6,83.1,15,15,0,5,0.0,1,51.0,3,0.2,media,0.20 dispositivos/estudiante (< 0.25),Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-016|2025-T2,CE-016,2025-T2,12,550,586,93.9,80.9,11,12,3,3,25.0,1,10.7,3,0.25,baja,Sin carencias según criterios,Rezago académico y brecha tecnológica,0.397,Tutoría académica
+CE-017|2025-T2,CE-017,2025-T2,17,799,831,96.1,86.6,17,17,0,3,0.0,0,0.0,6,0.35,alta,Sin acceso a internet,Condiciones favorables: menos estudiantes prioritarios,0.397,Equipos y conectividad
+CE-018|2025-T2,CE-018,2025-T2,18,859,883,97.3,83.0,17,18,1,3,5.6,1,47.7,6,0.33,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-019|2025-T2,CE-019,2025-T2,14,664,690,96.2,79.4,14,14,1,6,7.1,1,50.7,5,0.36,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-020|2025-T2,CE-020,2025-T2,13,621,640,97.0,82.2,13,13,0,2,0.0,1,17.7,4,0.31,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-021|2025-T2,CE-021,2025-T2,14,666,685,97.2,89.4,14,14,0,2,0.0,1,150.0,21,1.5,baja,Sin carencias según criterios,Condiciones favorables: más dispositivos por estudiante,0.397,Monitoreo regular
+CE-022|2025-T2,CE-022,2025-T2,15,722,743,97.2,89.7,15,15,0,3,0.0,1,48.5,6,0.4,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-023|2025-T2,CE-023,2025-T2,14,660,687,96.1,88.7,14,14,0,5,0.0,1,68.1,5,0.36,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-024|2025-T2,CE-024,2025-T2,15,702,735,95.5,87.8,15,15,0,2,0.0,1,21.4,4,0.27,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-025|2025-T2,CE-025,2025-T2,18,846,878,96.4,84.3,18,18,1,3,5.6,1,89.6,5,0.28,baja,Sin carencias según criterios,Condiciones favorables: menos estudiantes prioritarios,0.397,Monitoreo regular
+CE-026|2025-T2,CE-026,2025-T2,13,612,638,95.9,84.7,13,13,0,1,0.0,0,0.0,3,0.23,alta,Sin acceso a internet; 0.23 dispositivos/estudiante (< 0.25),Condiciones favorables: menos estudiantes prioritarios,0.397,Equipos y conectividad
+CE-027|2025-T2,CE-027,2025-T2,14,637,687,92.7,78.0,12,14,2,4,14.3,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-028|2025-T2,CE-028,2025-T2,18,835,885,94.4,81.1,17,18,1,6,5.6,0,0.0,1,0.06,alta,Sin acceso a internet; 0.06 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-029|2025-T2,CE-029,2025-T2,15,693,732,94.7,80.6,14,15,2,4,13.3,0,0.0,1,0.07,alta,Sin acceso a internet; 0.07 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-030|2025-T2,CE-030,2025-T2,16,753,788,95.6,73.9,12,16,3,5,18.8,1,27.9,0,0.0,alta,0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Tutoría + tecnología
+CE-031|2025-T2,CE-031,2025-T2,14,609,687,88.6,77.4,14,14,2,6,14.3,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-032|2025-T2,CE-032,2025-T2,18,830,880,94.3,76.4,17,18,2,5,11.1,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.397,Equipos y conectividad
+CE-001|2025-T3,CE-001,2025-T3,17,785,834,94.1,81.6,16,17,0,6,0.0,0,0.0,3,0.18,alta,Sin acceso a internet; 0.18 dispositivos/estudiante (< 0.25),Perfil promedio,0.39,Equipos y conectividad
+CE-002|2025-T3,CE-002,2025-T3,16,723,787,91.9,78.8,15,16,4,5,25.0,1,19.5,2,0.12,media,0.12 dispositivos/estudiante (< 0.25),Rezago académico y brecha tecnológica,0.39,Tutoría académica
+CE-003|2025-T3,CE-003,2025-T3,13,598,632,94.6,84.6,12,13,1,1,7.7,1,94.2,6,0.46,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-004|2025-T3,CE-004,2025-T3,12,570,581,98.1,88.2,12,12,0,1,0.0,0,0.0,4,0.33,alta,Sin acceso a internet,Perfil promedio,0.39,Equipos y conectividad
+CE-005|2025-T3,CE-005,2025-T3,17,770,838,91.9,78.1,17,17,1,5,5.9,0,0.0,1,0.06,alta,Sin acceso a internet; 0.06 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Equipos y conectividad
+CE-006|2025-T3,CE-006,2025-T3,14,637,679,93.8,76.3,12,14,2,5,14.3,0,0.0,1,0.07,alta,Sin acceso a internet; 0.07 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Equipos y conectividad
+CE-007|2025-T3,CE-007,2025-T3,17,785,833,94.2,84.8,17,17,1,3,5.9,0,0.0,2,0.12,alta,Sin acceso a internet; 0.12 dispositivos/estudiante (< 0.25),Perfil promedio,0.39,Equipos y conectividad
+CE-008|2025-T3,CE-008,2025-T3,18,838,883,94.9,81.8,17,18,2,4,11.1,1,49.6,6,0.33,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-009|2025-T3,CE-009,2025-T3,12,559,583,95.9,85.2,12,12,0,3,0.0,1,48.9,5,0.42,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-010|2025-T3,CE-010,2025-T3,17,802,836,95.9,88.1,17,17,0,5,0.0,1,39.3,7,0.41,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-011|2025-T3,CE-011,2025-T3,18,859,887,96.8,87.2,17,18,1,1,5.6,1,35.6,7,0.39,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-012|2025-T3,CE-012,2025-T3,17,785,834,94.1,82.5,17,17,0,6,0.0,1,74.0,6,0.35,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-013|2025-T3,CE-013,2025-T3,14,656,687,95.5,85.4,14,14,0,4,0.0,1,105.1,5,0.36,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-014|2025-T3,CE-014,2025-T3,14,656,683,96.0,82.5,14,14,0,3,0.0,1,25.2,4,0.29,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-015|2025-T3,CE-015,2025-T3,15,698,745,93.7,81.8,15,15,1,8,6.7,1,42.1,5,0.33,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-016|2025-T3,CE-016,2025-T3,12,553,588,94.0,81.9,12,12,0,4,0.0,0,0.0,1,0.08,alta,Sin acceso a internet; 0.08 dispositivos/estudiante (< 0.1),Perfil promedio,0.39,Equipos y conectividad
+CE-017|2025-T3,CE-017,2025-T3,17,795,834,95.3,87.3,17,17,0,3,0.0,0,0.0,5,0.29,alta,Sin acceso a internet,Perfil promedio,0.39,Equipos y conectividad
+CE-018|2025-T3,CE-018,2025-T3,18,835,882,94.7,83.6,18,18,1,5,5.6,1,97.2,7,0.39,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-019|2025-T3,CE-019,2025-T3,14,654,683,95.8,76.7,13,14,1,6,7.1,1,26.1,4,0.29,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-020|2025-T3,CE-020,2025-T3,13,616,637,96.7,82.3,13,13,0,1,0.0,1,114.6,4,0.31,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-021|2025-T3,CE-021,2025-T3,14,672,690,97.4,90.5,14,14,0,0,0.0,1,150.0,21,1.5,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-022|2025-T3,CE-022,2025-T3,15,700,731,95.8,89.3,15,15,1,1,6.7,1,86.8,7,0.47,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-023|2025-T3,CE-023,2025-T3,14,645,686,94.0,89.6,14,14,0,4,0.0,0,0.0,3,0.21,alta,Sin acceso a internet; 0.21 dispositivos/estudiante (< 0.25),Perfil promedio,0.39,Equipos y conectividad
+CE-024|2025-T3,CE-024,2025-T3,15,668,729,91.6,88.9,15,15,2,5,13.3,1,45.7,5,0.33,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-025|2025-T3,CE-025,2025-T3,18,833,882,94.4,83.7,18,18,0,5,0.0,1,28.0,3,0.17,media,0.17 dispositivos/estudiante (< 0.25),Perfil promedio,0.39,Monitoreo regular
+CE-026|2025-T3,CE-026,2025-T3,13,594,637,93.2,82.4,13,13,1,4,7.7,1,69.1,4,0.31,baja,Sin carencias según criterios,Perfil promedio,0.39,Monitoreo regular
+CE-027|2025-T3,CE-027,2025-T3,14,616,680,90.6,78.9,14,14,3,6,21.4,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Tutoría + tecnología
+CE-028|2025-T3,CE-028,2025-T3,18,810,886,91.4,81.4,17,18,1,10,5.6,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Equipos y conectividad
+CE-029|2025-T3,CE-029,2025-T3,15,691,739,93.5,80.6,13,15,4,4,26.7,1,30.3,0,0.0,alta,0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Tutoría + tecnología
+CE-030|2025-T3,CE-030,2025-T3,16,730,780,93.6,71.5,14,16,2,6,12.5,1,18.8,0,0.0,alta,0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Equipos y conectividad
+CE-031|2025-T3,CE-031,2025-T3,14,601,687,87.5,76.9,14,14,2,10,14.3,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Equipos y conectividad
+CE-032|2025-T3,CE-032,2025-T3,18,788,884,89.1,75.6,15,18,5,6,27.8,0,0.0,0,0.0,alta,Sin acceso a internet; 0.00 dispositivos/estudiante (< 0.1),Rezago académico y brecha tecnológica,0.39,Tutoría + tecnología

@@ -1,0 +1,32 @@
+﻿id,estudiante_codigo,fecha,tipo,texto,autor_rol
+HIST-020,E-0009,2025-08-12,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-029,E-0019,2025-07-28,observacion,Docente reporta desmotivación y dificultad para entregar tareas.,docente
+HIST-008,E-0021,2025-07-17,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-023,E-0022,2025-07-28,diagnostico,Diagnóstico de orientación: factores socioeconómicos que afectan la asistencia.,orientador
+HIST-012,E-0035,2025-11-04,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-900,E-0042,2025-08-20,observacion,Docente de Matemáticas reporta desmotivación y ausencias aisladas.,docente
+HIST-014,E-0071,2025-07-04,observacion,Familia informa cambio de residencia reciente.,docente
+HIST-003,E-0078,2025-11-05,diagnostico,Diagnóstico académico: brechas en matemáticas básicas.,orientador
+HIST-025,E-0104,2025-04-15,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-007,E-0117,2025-04-22,diagnostico,Diagnóstico de orientación: factores socioeconómicos que afectan la asistencia.,orientador
+HIST-013,E-0137,2025-04-04,observacion,Se observa mejora en participación durante las clases.,docente
+HIST-022,E-0149,2025-04-21,observacion,Docente reporta desmotivación y dificultad para entregar tareas.,docente
+HIST-027,E-0163,2025-11-03,diagnostico,Diagnóstico de orientación: factores socioeconómicos que afectan la asistencia.,orientador
+HIST-021,E-0167,2025-11-12,observacion,Docente reporta desmotivación y dificultad para entregar tareas.,docente
+HIST-005,E-0176,2025-07-16,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-015,E-0189,2025-10-10,diagnostico,Diagnóstico de orientación: factores socioeconómicos que afectan la asistencia.,orientador
+HIST-001,E-0227,2025-03-20,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-011,E-0239,2025-08-13,diagnostico,Diagnóstico académico: brechas en matemáticas básicas.,orientador
+HIST-024,E-0280,2025-11-04,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-010,E-0313,2025-03-27,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-017,E-0355,2025-07-28,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-019,E-0372,2025-03-21,diagnostico,Diagnóstico de orientación: factores socioeconómicos que afectan la asistencia.,orientador
+HIST-026,E-0377,2025-07-11,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-030,E-0404,2025-10-27,observacion,Docente reporta desmotivación y dificultad para entregar tareas.,docente
+HIST-009,E-0417,2025-10-15,observacion,Familia informa cambio de residencia reciente.,docente
+HIST-028,E-0429,2025-04-29,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-006,E-0430,2025-10-08,observacion,Docente reporta desmotivación y dificultad para entregar tareas.,docente
+HIST-016,E-0439,2025-03-17,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-004,E-0440,2025-03-24,intervencion,Tutoría académica grupal realizada.,orientador
+HIST-018,E-0444,2025-10-09,observacion,Requiere apoyo en comprensión lectora.,docente
+HIST-002,E-0487,2025-08-05,observacion,Requiere apoyo en comprensión lectora.,docente

@@ -1,0 +1,12 @@
+﻿id,ejecucion_id,fuente,archivo,fila,motivo,dimension_calidad,registro_original,formato
+1,1,estudiantes,estudiantes.csv,492,Campo requerido vacío: genero,Completitud,codigo_estudiante=E-9001 | sexo= | anio_nacimiento=2011,CSV
+2,1,estudiantes,estudiantes.csv,491,Registro duplicado exacto,Unicidad,codigo_estudiante=E-0011 | sexo=M | anio_nacimiento=2011,CSV
+3,1,asistencias,asistencias_2025.csv,73352,Asistencia de estudiante no registrado,Integridad referencial,codigo_estudiante=E-9999 | fecha=2025-03-04 | estado=presente,CSV
+4,1,asistencias,asistencias_2025.csv,73354,Fecha inválida o con formato no reconocido,Formato,codigo_estudiante=E-0004 | fecha=2025-13-45 | estado=presente,CSV
+5,1,asistencias,asistencias_2025.csv,73355,Estado de asistencia no reconocido,Formato,codigo_estudiante=E-0005 | fecha=2025-03-05 | estado=dormido,CSV
+6,1,asistencias,asistencias_2025.csv,73353,La fecha no pertenece a ningún período académico,Validez (rango),codigo_estudiante=E-0003 | fecha=2025-06-10 | estado=ausente,CSV
+7,1,asistencias,asistencias_2025.csv,73356,Registro duplicado exacto,Unicidad,codigo_estudiante=E-0001 | fecha=2025-03-06 | estado=presente,CSV
+8,1,calificaciones,calificaciones_2025.csv,8805,Campo requerido vacío: nota,Completitud,Código Estudiante=E-0008 | Periodo=2025-T1 | Materia=Educación Física | Calificación=,CSV
+9,1,calificaciones,calificaciones_2025.csv,8806,Nota no numérica,Formato,Código Estudiante=E-0009 | Periodo=2025-T1 | Materia=Educación Física | Calificación=8O,CSV
+10,1,calificaciones,calificaciones_2025.csv,8804,Nota fuera del rango 0-100,Validez (rango),Código Estudiante=E-0007 | Periodo=2025-T1 | Materia=Educación Física | Calificación=105,CSV
+11,1,seguimiento_historico,seguimiento_historico.json,33,Documento de estudiante no registrado,Integridad referencial,id=HIST-901 | estudiante_codigo=E-9999 | fecha=2025-08-21 | tipo=observacion | autor_rol=docente | texto=Registro huérfano (debe rechazarse).,JSON

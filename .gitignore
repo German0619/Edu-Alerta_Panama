@@ -17,3 +17,14 @@ snapshot.db-wal
 *.db
 *.db-shm
 *.db-wal
+
+# Power BI: caché y ajustes locales del proyecto (.pbip)
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Documentos y capturas: se entregan aparte, no van en el repositorio
+*.md
+!README.md
+*.pdf
+entrega/
+capturas/

@@ -1,0 +1,33 @@
+﻿centro_codigo,centro_nombre,region_codigo,zona,dependencia,nivel_educativo
+CE-001,Centro Educativo Bocas del Toro 1,BOC,rural,oficial,premedia
+CE-002,Centro Educativo Bocas del Toro 2,BOC,rural,oficial,media
+CE-003,Centro Educativo Chiriquí 1,CHI,urbana,oficial,premedia
+CE-004,Centro Educativo Chiriquí 2,CHI,rural,oficial,media
+CE-005,Centro Educativo Comarca Ngäbe-Buglé 1,CNB,rural,oficial,premedia
+CE-006,Centro Educativo Comarca Ngäbe-Buglé 2,CNB,rural,oficial,media
+CE-007,Centro Educativo Veraguas 1,VER,urbana,oficial,premedia
+CE-008,Centro Educativo Veraguas 2,VER,rural,oficial,media
+CE-009,Centro Educativo Herrera 1,HER,urbana,oficial,premedia
+CE-010,Centro Educativo Herrera 2,HER,rural,oficial,media
+CE-011,Centro Educativo Los Santos 1,LSA,urbana,oficial,premedia
+CE-012,Centro Educativo Los Santos 2,LSA,rural,oficial,media
+CE-013,Centro Educativo Coclé 1,COC,urbana,oficial,premedia
+CE-014,Centro Educativo Coclé 2,COC,rural,oficial,media
+CE-015,Centro Educativo Colón 1,COL,urbana,oficial,premedia
+CE-016,Centro Educativo Colón 2,COL,rural,oficial,media
+CE-017,Centro Educativo Panamá Oeste 1,POE,urbana,oficial,premedia
+CE-018,Centro Educativo Panamá Oeste 2,POE,urbana,particular,media
+CE-019,Centro Educativo Panamá Norte 1,PNO,urbana,oficial,premedia
+CE-020,Centro Educativo Panamá Norte 2,PNO,urbana,oficial,media
+CE-021,Centro Educativo Panamá Centro 1,PCE,urbana,oficial,premedia
+CE-022,Centro Educativo Panamá Centro 2,PCE,urbana,oficial,media
+CE-023,Centro Educativo San Miguelito 1,SMI,urbana,oficial,premedia
+CE-024,Centro Educativo San Miguelito 2,SMI,urbana,particular,media
+CE-025,Centro Educativo Panamá Este 1,PES,urbana,oficial,premedia
+CE-026,Centro Educativo Panamá Este 2,PES,urbana,oficial,media
+CE-027,Centro Educativo Comarca Guna Yala 1,CGY,rural,oficial,premedia
+CE-028,Centro Educativo Comarca Guna Yala 2,CGY,rural,oficial,media
+CE-029,Centro Educativo Darién 1,DAR,rural,oficial,premedia
+CE-030,Centro Educativo Darién 2,DAR,rural,oficial,media
+CE-031,Centro Educativo Comarca Emberá-Wounaan 1,CEW,rural,oficial,premedia
+CE-032,Centro Educativo Comarca Emberá-Wounaan 2,CEW,rural,oficial,media

@@ -1,0 +1,1239 @@
+{
+  "name": "EDU-ALERTA",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "es-ES",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "es-ES",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "dim_periodo",
+        "columns": [
+          {
+            "name": "periodo_codigo",
+            "dataType": "string",
+            "sourceColumn": "periodo_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "anio",
+            "dataType": "int64",
+            "sourceColumn": "anio",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "trimestre",
+            "dataType": "int64",
+            "sourceColumn": "trimestre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fecha_inicio",
+            "dataType": "dateTime",
+            "sourceColumn": "fecha_inicio",
+            "summarizeBy": "none",
+            "formatString": "dd/mm/yyyy"
+          },
+          {
+            "name": "fecha_fin",
+            "dataType": "dateTime",
+            "sourceColumn": "fecha_fin",
+            "summarizeBy": "none",
+            "formatString": "dd/mm/yyyy"
+          },
+          {
+            "name": "orden",
+            "dataType": "int64",
+            "sourceColumn": "orden",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "etiqueta",
+            "dataType": "string",
+            "sourceColumn": "etiqueta",
+            "summarizeBy": "none",
+            "sortByColumn": "orden"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_periodo",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"dim_periodo.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"periodo_codigo\", type text}, {\"anio\", Int64.Type}, {\"trimestre\", Int64.Type}, {\"fecha_inicio\", type datetime}, {\"fecha_fin\", type datetime}, {\"orden\", Int64.Type}, {\"etiqueta\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_region",
+        "columns": [
+          {
+            "name": "region_codigo",
+            "dataType": "string",
+            "sourceColumn": "region_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region_nombre",
+            "dataType": "string",
+            "sourceColumn": "region_nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region_tipo",
+            "dataType": "string",
+            "sourceColumn": "region_tipo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "latitud",
+            "dataType": "double",
+            "sourceColumn": "latitud",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "longitud",
+            "dataType": "double",
+            "sourceColumn": "longitud",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_region",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"dim_region.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"region_codigo\", type text}, {\"region_nombre\", type text}, {\"region_tipo\", type text}, {\"latitud\", type number}, {\"longitud\", type number}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_centro",
+        "columns": [
+          {
+            "name": "centro_codigo",
+            "dataType": "string",
+            "sourceColumn": "centro_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "centro_nombre",
+            "dataType": "string",
+            "sourceColumn": "centro_nombre",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region_codigo",
+            "dataType": "string",
+            "sourceColumn": "region_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "zona",
+            "dataType": "string",
+            "sourceColumn": "zona",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dependencia",
+            "dataType": "string",
+            "sourceColumn": "dependencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nivel_educativo",
+            "dataType": "string",
+            "sourceColumn": "nivel_educativo",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_centro",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"dim_centro.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"centro_codigo\", type text}, {\"centro_nombre\", type text}, {\"region_codigo\", type text}, {\"zona\", type text}, {\"dependencia\", type text}, {\"nivel_educativo\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_estudiante",
+        "columns": [
+          {
+            "name": "estudiante_codigo",
+            "dataType": "string",
+            "sourceColumn": "estudiante_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "genero",
+            "dataType": "string",
+            "sourceColumn": "genero",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "anio_nacimiento",
+            "dataType": "int64",
+            "sourceColumn": "anio_nacimiento",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_estudiante",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"dim_estudiante.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"estudiante_codigo\", type text}, {\"genero\", type text}, {\"anio_nacimiento\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "hechos_estudiante",
+        "columns": [
+          {
+            "name": "clave",
+            "dataType": "string",
+            "sourceColumn": "clave",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "estudiante_codigo",
+            "dataType": "string",
+            "sourceColumn": "estudiante_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "periodo_codigo",
+            "dataType": "string",
+            "sourceColumn": "periodo_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "centro_codigo",
+            "dataType": "string",
+            "sourceColumn": "centro_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "grado",
+            "dataType": "int64",
+            "sourceColumn": "grado",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dias_programados",
+            "dataType": "int64",
+            "sourceColumn": "dias_programados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dias_asistidos",
+            "dataType": "int64",
+            "sourceColumn": "dias_asistidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ausencias_injustificadas",
+            "dataType": "int64",
+            "sourceColumn": "ausencias_injustificadas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ausencias_justificadas",
+            "dataType": "int64",
+            "sourceColumn": "ausencias_justificadas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "asistencia_pct",
+            "dataType": "double",
+            "sourceColumn": "asistencia_pct",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          },
+          {
+            "name": "max_ausencias_consecutivas",
+            "dataType": "int64",
+            "sourceColumn": "max_ausencias_consecutivas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promedio",
+            "dataType": "double",
+            "sourceColumn": "promedio",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          },
+          {
+            "name": "asignaturas_reprobadas",
+            "dataType": "int64",
+            "sourceColumn": "asignaturas_reprobadas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "aprobado",
+            "dataType": "int64",
+            "sourceColumn": "aprobado",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nivel_alerta",
+            "dataType": "string",
+            "sourceColumn": "nivel_alerta",
+            "summarizeBy": "none",
+            "sortByColumn": "nivel_orden"
+          },
+          {
+            "name": "nivel_orden",
+            "dataType": "int64",
+            "sourceColumn": "nivel_orden",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "es_prioritario",
+            "dataType": "int64",
+            "sourceColumn": "es_prioritario",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "es_preventivo",
+            "dataType": "int64",
+            "sourceColumn": "es_preventivo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "en_alerta",
+            "dataType": "int64",
+            "sourceColumn": "en_alerta",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivo_asistencia",
+            "dataType": "int64",
+            "sourceColumn": "motivo_asistencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivo_promedio",
+            "dataType": "int64",
+            "sourceColumn": "motivo_promedio",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivo_ausencias_seguidas",
+            "dataType": "int64",
+            "sourceColumn": "motivo_ausencias_seguidas",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "num_motivos",
+            "dataType": "int64",
+            "sourceColumn": "num_motivos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivos_texto",
+            "dataType": "string",
+            "sourceColumn": "motivos_texto",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "nivel_anterior",
+            "dataType": "string",
+            "sourceColumn": "nivel_anterior",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "tendencia",
+            "dataType": "string",
+            "sourceColumn": "tendencia",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "avisado_antes",
+            "dataType": "int64",
+            "sourceColumn": "avisado_antes",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "hechos_estudiante",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"hechos_estudiante.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"clave\", type text}, {\"estudiante_codigo\", type text}, {\"periodo_codigo\", type text}, {\"centro_codigo\", type text}, {\"grado\", Int64.Type}, {\"dias_programados\", Int64.Type}, {\"dias_asistidos\", Int64.Type}, {\"ausencias_injustificadas\", Int64.Type}, {\"ausencias_justificadas\", Int64.Type}, {\"asistencia_pct\", type number}, {\"max_ausencias_consecutivas\", Int64.Type}, {\"promedio\", type number}, {\"asignaturas_reprobadas\", Int64.Type}, {\"aprobado\", Int64.Type}, {\"nivel_alerta\", type text}, {\"nivel_orden\", Int64.Type}, {\"es_prioritario\", Int64.Type}, {\"es_preventivo\", Int64.Type}, {\"en_alerta\", Int64.Type}, {\"motivo_asistencia\", Int64.Type}, {\"motivo_promedio\", Int64.Type}, {\"motivo_ausencias_seguidas\", Int64.Type}, {\"num_motivos\", Int64.Type}, {\"motivos_texto\", type text}, {\"nivel_anterior\", type text}, {\"tendencia\", type text}, {\"avisado_antes\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "hechos_centro",
+        "columns": [
+          {
+            "name": "clave",
+            "dataType": "string",
+            "sourceColumn": "clave",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "centro_codigo",
+            "dataType": "string",
+            "sourceColumn": "centro_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "periodo_codigo",
+            "dataType": "string",
+            "sourceColumn": "periodo_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "estudiantes",
+            "dataType": "int64",
+            "sourceColumn": "estudiantes",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dias_asistidos",
+            "dataType": "int64",
+            "sourceColumn": "dias_asistidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dias_programados",
+            "dataType": "int64",
+            "sourceColumn": "dias_programados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "asistencia_pct",
+            "dataType": "double",
+            "sourceColumn": "asistencia_pct",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          },
+          {
+            "name": "promedio",
+            "dataType": "double",
+            "sourceColumn": "promedio",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          },
+          {
+            "name": "aprobados",
+            "dataType": "int64",
+            "sourceColumn": "aprobados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evaluados",
+            "dataType": "int64",
+            "sourceColumn": "evaluados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "prioritarios",
+            "dataType": "int64",
+            "sourceColumn": "prioritarios",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "preventivos",
+            "dataType": "int64",
+            "sourceColumn": "preventivos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pct_prioritarios",
+            "dataType": "double",
+            "sourceColumn": "pct_prioritarios",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          },
+          {
+            "name": "tiene_internet",
+            "dataType": "int64",
+            "sourceColumn": "tiene_internet",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "velocidad_mbps",
+            "dataType": "double",
+            "sourceColumn": "velocidad_mbps",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          },
+          {
+            "name": "dispositivos",
+            "dataType": "int64",
+            "sourceColumn": "dispositivos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dispositivos_por_estudiante",
+            "dataType": "double",
+            "sourceColumn": "dispositivos_por_estudiante",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "necesidad_tecnologica",
+            "dataType": "string",
+            "sourceColumn": "necesidad_tecnologica",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivo_tecnologico",
+            "dataType": "string",
+            "sourceColumn": "motivo_tecnologico",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "grupo_kmeans",
+            "dataType": "string",
+            "sourceColumn": "grupo_kmeans",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "silueta_kmeans",
+            "dataType": "double",
+            "sourceColumn": "silueta_kmeans",
+            "summarizeBy": "none",
+            "formatString": "0.00"
+          },
+          {
+            "name": "tipo_apoyo",
+            "dataType": "string",
+            "sourceColumn": "tipo_apoyo",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "hechos_centro",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"hechos_centro.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"clave\", type text}, {\"centro_codigo\", type text}, {\"periodo_codigo\", type text}, {\"estudiantes\", Int64.Type}, {\"dias_asistidos\", Int64.Type}, {\"dias_programados\", Int64.Type}, {\"asistencia_pct\", type number}, {\"promedio\", type number}, {\"aprobados\", Int64.Type}, {\"evaluados\", Int64.Type}, {\"prioritarios\", Int64.Type}, {\"preventivos\", Int64.Type}, {\"pct_prioritarios\", type number}, {\"tiene_internet\", Int64.Type}, {\"velocidad_mbps\", type number}, {\"dispositivos\", Int64.Type}, {\"dispositivos_por_estudiante\", type number}, {\"necesidad_tecnologica\", type text}, {\"motivo_tecnologico\", type text}, {\"grupo_kmeans\", type text}, {\"silueta_kmeans\", type number}, {\"tipo_apoyo\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_archivos",
+        "columns": [
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "archivo",
+            "dataType": "string",
+            "sourceColumn": "archivo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "leidos",
+            "dataType": "int64",
+            "sourceColumn": "leidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "aceptados",
+            "dataType": "int64",
+            "sourceColumn": "aceptados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rechazados",
+            "dataType": "int64",
+            "sourceColumn": "rechazados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ejecucion_id",
+            "dataType": "int64",
+            "sourceColumn": "ejecucion_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "procesado_en",
+            "dataType": "dateTime",
+            "sourceColumn": "procesado_en",
+            "summarizeBy": "none",
+            "formatString": "dd/mm/yyyy hh:nn"
+          },
+          {
+            "name": "formato",
+            "dataType": "string",
+            "sourceColumn": "formato",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "entidad",
+            "dataType": "string",
+            "sourceColumn": "entidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "responsable",
+            "dataType": "string",
+            "sourceColumn": "responsable",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "descripcion",
+            "dataType": "string",
+            "sourceColumn": "descripcion",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pct_aceptado",
+            "dataType": "double",
+            "sourceColumn": "pct_aceptado",
+            "summarizeBy": "none",
+            "formatString": "0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_archivos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"calidad_archivos.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"fuente\", type text}, {\"archivo\", type text}, {\"leidos\", Int64.Type}, {\"aceptados\", Int64.Type}, {\"rechazados\", Int64.Type}, {\"ejecucion_id\", Int64.Type}, {\"procesado_en\", type datetime}, {\"formato\", type text}, {\"entidad\", type text}, {\"responsable\", type text}, {\"descripcion\", type text}, {\"pct_aceptado\", type number}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_rechazos",
+        "columns": [
+          {
+            "name": "id",
+            "dataType": "int64",
+            "sourceColumn": "id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ejecucion_id",
+            "dataType": "int64",
+            "sourceColumn": "ejecucion_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "archivo",
+            "dataType": "string",
+            "sourceColumn": "archivo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fila",
+            "dataType": "int64",
+            "sourceColumn": "fila",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "motivo",
+            "dataType": "string",
+            "sourceColumn": "motivo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dimension_calidad",
+            "dataType": "string",
+            "sourceColumn": "dimension_calidad",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "registro_original",
+            "dataType": "string",
+            "sourceColumn": "registro_original",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "formato",
+            "dataType": "string",
+            "sourceColumn": "formato",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_rechazos",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"calidad_rechazos.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"id\", Int64.Type}, {\"ejecucion_id\", Int64.Type}, {\"fuente\", type text}, {\"archivo\", type text}, {\"fila\", Int64.Type}, {\"motivo\", type text}, {\"dimension_calidad\", type text}, {\"registro_original\", type text}, {\"formato\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_correcciones",
+        "columns": [
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "archivo",
+            "dataType": "string",
+            "sourceColumn": "archivo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "regla",
+            "dataType": "string",
+            "sourceColumn": "regla",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "columna",
+            "dataType": "string",
+            "sourceColumn": "columna",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "valores_corregidos",
+            "dataType": "int64",
+            "sourceColumn": "valores_corregidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "formato",
+            "dataType": "string",
+            "sourceColumn": "formato",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_correcciones",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"calidad_correcciones.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"fuente\", type text}, {\"archivo\", type text}, {\"regla\", type text}, {\"columna\", type text}, {\"valores_corregidos\", Int64.Type}, {\"formato\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_columnas",
+        "columns": [
+          {
+            "name": "fuente",
+            "dataType": "string",
+            "sourceColumn": "fuente",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "archivo",
+            "dataType": "string",
+            "sourceColumn": "archivo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "columna_original",
+            "dataType": "string",
+            "sourceColumn": "columna_original",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "columna_estandar",
+            "dataType": "string",
+            "sourceColumn": "columna_estandar",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "renombrada",
+            "dataType": "int64",
+            "sourceColumn": "renombrada",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_columnas",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"calidad_columnas.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"fuente\", type text}, {\"archivo\", type text}, {\"columna_original\", type text}, {\"columna_estandar\", type text}, {\"renombrada\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "calidad_ejecuciones",
+        "columns": [
+          {
+            "name": "ejecucion_id",
+            "dataType": "int64",
+            "sourceColumn": "ejecucion_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "inicio",
+            "dataType": "dateTime",
+            "sourceColumn": "inicio",
+            "summarizeBy": "none",
+            "formatString": "dd/mm/yyyy hh:nn"
+          },
+          {
+            "name": "fin",
+            "dataType": "dateTime",
+            "sourceColumn": "fin",
+            "summarizeBy": "none",
+            "formatString": "dd/mm/yyyy hh:nn"
+          },
+          {
+            "name": "estado",
+            "dataType": "string",
+            "sourceColumn": "estado",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "disparador",
+            "dataType": "string",
+            "sourceColumn": "disparador",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "leidos",
+            "dataType": "int64",
+            "sourceColumn": "leidos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "aceptados",
+            "dataType": "int64",
+            "sourceColumn": "aceptados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rechazados",
+            "dataType": "int64",
+            "sourceColumn": "rechazados",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "omitidos",
+            "dataType": "int64",
+            "sourceColumn": "omitidos",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "calidad_ejecuciones",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"calidad_ejecuciones.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"ejecucion_id\", Int64.Type}, {\"inicio\", type datetime}, {\"fin\", type datetime}, {\"estado\", type text}, {\"disparador\", type text}, {\"leidos\", Int64.Type}, {\"aceptados\", Int64.Type}, {\"rechazados\", Int64.Type}, {\"omitidos\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "seguimiento",
+        "columns": [
+          {
+            "name": "id",
+            "dataType": "string",
+            "sourceColumn": "id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "estudiante_codigo",
+            "dataType": "string",
+            "sourceColumn": "estudiante_codigo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fecha",
+            "dataType": "dateTime",
+            "sourceColumn": "fecha",
+            "summarizeBy": "none",
+            "formatString": "dd/mm/yyyy"
+          },
+          {
+            "name": "tipo",
+            "dataType": "string",
+            "sourceColumn": "tipo",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "texto",
+            "dataType": "string",
+            "sourceColumn": "texto",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "autor_rol",
+            "dataType": "string",
+            "sourceColumn": "autor_rol",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "seguimiento",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = Csv.Document(File.Contents(CarpetaDatos & \"seguimiento.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),",
+                "    Tipos = Table.TransformColumnTypes(Encabezados, {{\"id\", type text}, {\"estudiante_codigo\", type text}, {\"fecha\", type datetime}, {\"tipo\", type text}, {\"texto\", type text}, {\"autor_rol\", type text}}, \"en-US\")",
+                "in",
+                "    Tipos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Medidas",
+        "columns": [
+          {
+            "name": "x",
+            "dataType": "string",
+            "sourceColumn": "x",
+            "isHidden": true,
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Medidas",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Origen = #table(type table [x = text], {})",
+                "in",
+                "    Origen"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Registros leídos",
+            "expression": "SUM ( calidad_archivos[leidos] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registros aceptados",
+            "expression": "SUM ( calidad_archivos[aceptados] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Registros rechazados",
+            "expression": "SUM ( calidad_archivos[rechazados] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "% aceptado",
+            "expression": "DIVIDE ( [Registros aceptados], [Registros leídos] )",
+            "formatString": "0.00 %;-0.00 %;0.00 %"
+          },
+          {
+            "name": "Valores corregidos",
+            "expression": "SUM ( calidad_correcciones[valores_corregidos] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Encabezados unificados",
+            "expression": "CALCULATE ( COUNTROWS ( calidad_columnas ), calidad_columnas[renombrada] = 1 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Fuentes cargadas",
+            "expression": "DISTINCTCOUNT ( calidad_archivos[fuente] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Rechazos",
+            "expression": "COUNTROWS ( calidad_rechazos )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Estado de los datos",
+            "expression": "IF ( [% aceptado] >= 0.99 && [Fuentes cargadas] = 9, \"Apto para decidir\", \"Revisar antes de decidir\" )"
+          },
+          {
+            "name": "Color estado",
+            "expression": "IF ( [Estado de los datos] = \"Apto para decidir\", \"#C8E6A0\", \"#FFB4A2\" )"
+          },
+          {
+            "name": "Última carga",
+            "expression": "MAX ( calidad_ejecuciones[fin] )",
+            "formatString": "dd/mm/yyyy hh:nn"
+          },
+          {
+            "name": "Estudiantes",
+            "expression": "COUNTROWS ( hechos_estudiante )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Prioritarios",
+            "expression": "SUM ( hechos_estudiante[es_prioritario] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Preventivos",
+            "expression": "SUM ( hechos_estudiante[es_preventivo] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Tasa de asistencia",
+            "expression": "DIVIDE ( SUM ( hechos_estudiante[dias_asistidos] ), SUM ( hechos_estudiante[dias_programados] ) )",
+            "formatString": "0.0 %;-0.0 %;0.0 %"
+          },
+          {
+            "name": "Tasa de aprobación",
+            "expression": "DIVIDE ( SUM ( hechos_estudiante[aprobado] ), COUNT ( hechos_estudiante[aprobado] ) )",
+            "formatString": "0.0 %;-0.0 %;0.0 %"
+          },
+          {
+            "name": "Prioritarios con señal previa",
+            "expression": "CALCULATE ( [Prioritarios], hechos_estudiante[nivel_anterior] IN { \"preventivo\", \"prioritario\" } )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "% con señal previa",
+            "expression": "DIVIDE ( [Prioritarios con señal previa], [Prioritarios] )",
+            "formatString": "0.0 %;-0.0 %;0.0 %"
+          },
+          {
+            "name": "Motivo: asistencia",
+            "expression": "CALCULATE ( [Prioritarios], hechos_estudiante[motivo_asistencia] = 1 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Motivo: ausencias seguidas",
+            "expression": "CALCULATE ( [Prioritarios], hechos_estudiante[motivo_ausencias_seguidas] = 1 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Motivo: promedio",
+            "expression": "CALCULATE ( [Prioritarios], hechos_estudiante[motivo_promedio] = 1 )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Color nivel",
+            "expression": "SWITCH ( SELECTEDVALUE ( hechos_estudiante[nivel_alerta] ), \"prioritario\", \"#F2C9BD\", \"preventivo\", \"#F6E3B4\", \"#FFFFFF\" )"
+          },
+          {
+            "name": "Centros",
+            "expression": "DISTINCTCOUNT ( hechos_centro[centro_codigo] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Estudiantes del centro",
+            "expression": "SUM ( hechos_centro[estudiantes] )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "% prioritarios",
+            "expression": "DIVIDE ( SUM ( hechos_centro[prioritarios] ), SUM ( hechos_centro[estudiantes] ) )",
+            "formatString": "0.0 %;-0.0 %;0.0 %"
+          },
+          {
+            "name": "Conectividad",
+            "expression": "AVERAGE ( hechos_centro[tiene_internet] )",
+            "formatString": "0.0 %;-0.0 %;0.0 %"
+          },
+          {
+            "name": "Dispositivos por estudiante",
+            "expression": "DIVIDE ( SUM ( hechos_centro[dispositivos] ), SUM ( hechos_centro[estudiantes] ) )",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Centros que requieren tutoría",
+            "expression": "CALCULATE ( [Centros], hechos_centro[tipo_apoyo] IN { \"Tutoría académica\", \"Tutoría + tecnología\" } )",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Centros que requieren equipos",
+            "expression": "CALCULATE ( [Centros], hechos_centro[tipo_apoyo] IN { \"Equipos y conectividad\", \"Tutoría + tecnología\" } )",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "595506ee-f4fd-5de1-8d94-911a6bce3b66",
+        "fromTable": "hechos_estudiante",
+        "fromColumn": "periodo_codigo",
+        "toTable": "dim_periodo",
+        "toColumn": "periodo_codigo"
+      },
+      {
+        "name": "7e25b285-e892-56da-914c-656ae032b7d0",
+        "fromTable": "hechos_centro",
+        "fromColumn": "periodo_codigo",
+        "toTable": "dim_periodo",
+        "toColumn": "periodo_codigo"
+      },
+      {
+        "name": "9fd132c4-1dba-546b-9eba-b6065c85debe",
+        "fromTable": "hechos_estudiante",
+        "fromColumn": "centro_codigo",
+        "toTable": "dim_centro",
+        "toColumn": "centro_codigo"
+      },
+      {
+        "name": "7b69c260-58a5-5a66-8755-724547252634",
+        "fromTable": "hechos_centro",
+        "fromColumn": "centro_codigo",
+        "toTable": "dim_centro",
+        "toColumn": "centro_codigo"
+      },
+      {
+        "name": "65d682f6-b478-5d88-bc11-45075a9ca430",
+        "fromTable": "dim_centro",
+        "fromColumn": "region_codigo",
+        "toTable": "dim_region",
+        "toColumn": "region_codigo"
+      },
+      {
+        "name": "97d63997-de67-5f5a-b194-51ef3aeeccb9",
+        "fromTable": "hechos_estudiante",
+        "fromColumn": "estudiante_codigo",
+        "toTable": "dim_estudiante",
+        "toColumn": "estudiante_codigo"
+      },
+      {
+        "name": "e1ee2a66-eb18-504b-bf09-3ad7d8b46b98",
+        "fromTable": "seguimiento",
+        "fromColumn": "estudiante_codigo",
+        "toTable": "dim_estudiante",
+        "toColumn": "estudiante_codigo"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "CarpetaDatos",
+        "kind": "m",
+        "expression": "\"c:\\\\Users\\\\aliso\\\\OneDrive\\\\Documentos\\\\Universidad\\\\Semestral sig\\\\Edu-Alerta_Panama\\\\powerbi\\\\datos\\\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"CarpetaDatos\", \"dim_periodo\", \"dim_region\", \"dim_centro\", \"dim_estudiante\", \"hechos_estudiante\", \"hechos_centro\", \"calidad_archivos\", \"calidad_rechazos\", \"calidad_correcciones\", \"calidad_columnas\", \"calidad_ejecuciones\", \"seguimiento\", \"Medidas\"]"
+      }
+    ]
+  }
+}

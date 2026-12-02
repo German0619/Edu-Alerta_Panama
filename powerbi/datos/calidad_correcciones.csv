@@ -1,0 +1,7 @@
+﻿fuente,archivo,regla,columna,valores_corregidos,formato
+centros,centros.csv,Espacios sobrantes eliminados,(todas),1,CSV
+centros,centros.csv,Código de centro llevado a CE-NNN,codigo,1,CSV
+centros,centros.csv,Texto llevado a minúsculas,zona,1,CSV
+estudiantes,estudiantes.csv,Código de estudiante llevado a E-NNNN,codigo,1,CSV
+asistencias,asistencias_2025.csv,Fecha dd/mm/aaaa convertida a aaaa-mm-dd,fecha,10479,CSV
+asistencias,asistencias_2025.csv,"Estado abreviado (P, A, J, T…) traducido",estado,11799,CSV

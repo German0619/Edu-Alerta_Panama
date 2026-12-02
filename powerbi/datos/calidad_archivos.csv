@@ -1,0 +1,10 @@
+﻿fuente,archivo,leidos,aceptados,rechazados,ejecucion_id,procesado_en,formato,entidad,responsable,descripcion,pct_aceptado
+asistencias,asistencias_2025.csv,73355,73350,5,1,2026-12-01T17:20:33,CSV,asistencias,Alison Vargas,"Asistencia diaria por estudiante (presente, ausente, justificada, tardanza).",99.99
+calificaciones,calificaciones_2025.csv,8805,8802,3,1,2026-12-01T17:20:34,CSV,calificaciones,Alison Vargas,"Nota final por estudiante, asignatura y período (escala 0-100).",99.97
+centros,centros.csv,32,32,0,1,2026-12-01T17:20:32,CSV,centros,Germán Carreño,"Centros educativos ficticios con región, zona y dependencia.",100.0
+estudiantes,estudiantes.csv,491,489,2,1,2026-12-01T17:20:32,CSV,estudiantes,Alison Vargas,Estudiantes ficticios con identificador anónimo (sin nombres ni cédulas).,99.59
+matriculas,matriculas.csv,1467,1467,0,1,2026-12-01T17:20:32,CSV,matriculas,Alison Vargas,"Matrícula de cada estudiante por centro, grado y período.",100.0
+periodos,periodos.csv,4,4,0,1,2026-12-01T17:20:32,CSV,periodos,Germán Carreño,Períodos académicos (trimestres) con fechas de inicio y fin.,100.0
+recursos_tecnologicos,inventario_tecnologico.csv,96,96,0,1,2026-12-01T17:20:32,CSV,recursos_tecnologicos,Germán Carreño,Conectividad y dispositivos funcionales por centro y período.,100.0
+regiones,regiones.geojson,16,16,0,1,2026-12-01T17:20:32,GEOJSON,regiones,Nathalia Rivera,Regiones educativas de Panamá con geometría aproximada para el mapa.,100.0
+seguimiento_historico,seguimiento_historico.json,32,31,1,1,2026-12-01T17:20:34,JSON,observaciones,Alison Vargas,"Observaciones, diagnósticos e intervenciones históricas (documentos).",96.88

@@ -1,0 +1,42 @@
+﻿fuente,archivo,columna_original,columna_estandar,renombrada
+regiones,regiones.geojson,codigo,codigo,0
+regiones,regiones.geojson,nombre,nombre,0
+regiones,regiones.geojson,tipo,tipo,0
+centros,centros.csv,Código Centro,codigo,1
+centros,centros.csv,Nombre Centro,nombre,1
+centros,centros.csv,Region,region_codigo,1
+centros,centros.csv,Zona,zona,1
+centros,centros.csv,Dependencia,dependencia,1
+centros,centros.csv,Nivel,nivel,1
+periodos,periodos.csv,codigo,codigo,0
+periodos,periodos.csv,anio,anio,0
+periodos,periodos.csv,trimestre,trimestre,0
+periodos,periodos.csv,fecha_inicio,fecha_inicio,0
+periodos,periodos.csv,fecha_fin,fecha_fin,0
+estudiantes,estudiantes.csv,codigo_estudiante,codigo,1
+estudiantes,estudiantes.csv,sexo,genero,1
+estudiantes,estudiantes.csv,anio_nacimiento,anio_nacimiento,0
+matriculas,matriculas.csv,estudiante_codigo,estudiante_codigo,0
+matriculas,matriculas.csv,centro_codigo,centro_codigo,0
+matriculas,matriculas.csv,periodo_codigo,periodo_codigo,0
+matriculas,matriculas.csv,grado,grado,0
+matriculas,matriculas.csv,estado,estado,0
+recursos_tecnologicos,inventario_tecnologico.csv,centro,centro_codigo,1
+recursos_tecnologicos,inventario_tecnologico.csv,periodo,periodo_codigo,1
+recursos_tecnologicos,inventario_tecnologico.csv,internet,tiene_internet,1
+recursos_tecnologicos,inventario_tecnologico.csv,velocidad,velocidad_mbps,1
+recursos_tecnologicos,inventario_tecnologico.csv,computadoras,computadoras_funcionales,1
+recursos_tecnologicos,inventario_tecnologico.csv,tabletas,tabletas_funcionales,1
+asistencias,asistencias_2025.csv,codigo_estudiante,estudiante_codigo,1
+asistencias,asistencias_2025.csv,fecha,fecha,0
+asistencias,asistencias_2025.csv,estado,estado,0
+calificaciones,calificaciones_2025.csv,Código Estudiante,estudiante_codigo,1
+calificaciones,calificaciones_2025.csv,Periodo,periodo_codigo,1
+calificaciones,calificaciones_2025.csv,Materia,asignatura,1
+calificaciones,calificaciones_2025.csv,Calificación,nota,1
+seguimiento_historico,seguimiento_historico.json,id,id,0
+seguimiento_historico,seguimiento_historico.json,estudiante_codigo,estudiante_codigo,0
+seguimiento_historico,seguimiento_historico.json,fecha,fecha,0
+seguimiento_historico,seguimiento_historico.json,tipo,tipo,0
+seguimiento_historico,seguimiento_historico.json,autor_rol,autor_rol,0
+seguimiento_historico,seguimiento_historico.json,texto,texto,0
